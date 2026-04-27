@@ -1,0 +1,10 @@
+Timestamp,Employee Name,Employee ID,Session,Action,Status,Message
+04/05/2026 09:00:00 AM,Ahmed Ali,EMP001,morning,checkin,on_time,You are on time. Have a great day!
+04/05/2026 09:08:00 AM,Sara Khan,EMP002,morning,checkin,late,You are late by 8 minutes. Please ensure punctuality.
+04/05/2026 09:22:00 AM,Mohammed Hassan,EMP003,morning,checkin,very_late,You are 22 minutes late. Please report to the manager.
+04/05/2026 01:00:00 PM,Ahmed Ali,EMP001,afternoon_out,checkout,on_schedule,Checkout recorded. See you next time!
+04/05/2026 01:00:00 PM,Sara Khan,EMP002,afternoon_out,checkout,on_schedule,Checkout recorded. See you next time!
+04/05/2026 01:30:00 PM,Ahmed Ali,EMP001,afternoon_in,checkin,on_time,You are on time. Have a great day!
+04/05/2026 01:45:00 PM,Sara Khan,EMP002,afternoon_in,checkin,late,You are late by 15 minutes. Please ensure punctuality.
+04/05/2026 06:00:00 PM,Ahmed Ali,EMP001,evening,checkout,on_schedule,Checkout recorded. See you next time!
+04/05/2026 06:15:00 PM,Sara Khan,EMP002,evening,checkout,on_schedule,Checkout recorded. You worked 15 minutes of overtime. Thank you!
